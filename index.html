@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athish Mani | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <img src="./assets/images/name.png" alt="Athish Logo">
+      </a>
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li><a href="#home" class="navbar-link">Home</a></li>
+          <li><a href="#about" class="navbar-link">About</a></li>
+          <li><a href="#skills" class="navbar-link">Skills & Certifications</a></li>
+          <li><a href="#whatido" class="navbar-link">What I Do</a></li>
+          <li><a href="#experience" class="navbar-link">Experience</a></li>
+          <li><a href="#projects" class="navbar-link">Projects</a></li>
+          <li><a href="#contact" class="navbar-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-container">
+    
+    <!-- Profile Image -->
+    <figure class="hero-banner">
+      <img src="./assets/images/profile.jpg" alt="Athish Mani" class="profile-img">
+    </figure>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1 class="h1 hero-title">
+        Hi, I’m <span class="highlight">Athish Mani</span>
+      </h1>
+
+      <!-- Typing animation text -->
+      <h2 class="typing-text">
+        <span id="typed"></span>
+      </h2>
+
+      <!-- Quote and description -->
+      <p class="section-text">
+        <em>“Without data, you’re just another person with an opinion.”</em>
+        <br><br>
+        In today’s world, data isn’t just numbers — it’s the foundation of every smart decision, every innovation, and every breakthrough. 
+        The ability to interpret data and translate it into actionable insight is what turns information into impact.
+      </p>
+
+      <!-- Buttons -->
+      <div class="btn-wrapper">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- === ABOUT === -->
+<section class="about" id="about">
+  <div class="about-card">
+    <h2 class="about-title">About Me</h2>
+
+    <div class="about-grid">
+      <ul class="about-info">
+        <li><span>City:</span> Atlanta, Georgia</li>
+        <li><span>Email:</span> <a href="mailto:athishmani.work@gmail.com">athishmani.work@gmail.com</a></li>
+        <li><span>Phone:</span> <a href="tel:+1404457450">+1 (404) 457-450</a></li>
+      </ul>
+
+      <ul class="about-info">
+        <li><span>Birthday:</span> 26 Nov 2002</li>
+        <li><span>Degree:</span> Master in Data Science & Analytics</li>
+      </ul>
+    </div>
+
+    <p class="about-text">
+      I love exploring data, finding patterns, and turning them into insights that actually make a difference.
+      For me, data isn’t just about numbers or dashboards – it’s about understanding stories, solving problems,
+      and helping people make smarter decisions.
+    </p>
+
+    <br><br>
+
+    <p class="about-text">
+      I work with tools like <strong>Python</strong>, <strong>SQL</strong>, <strong>Tableau</strong>,
+      <strong>Power BI</strong>, and <strong>Snowflake</strong> to build everything from interactive dashboards
+      and predictive models to automated data pipelines. Over time, I’ve worked on projects across healthcare,
+      logistics, and business analytics, where I’ve seen firsthand how the right data can transform how
+      organizations think and operate.
+    </p>
+
+    <br><br>
+
+    <p class="about-text">
+      Whether I’m analyzing hospital data to improve patient flow or forecasting trends with machine learning –
+      I’m always driven by curiosity and impact. I enjoy connecting the dots between data and decisions,
+      and making complex things simple, clear, and meaningful.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS & CERTIFICATIONS -->
+<section id="skills" class="skills-section">
+  <h2>Skills & Certifications</h2>
+  <h3 class="tech-stack-title">Tech Stack</h3>
+
+  <!-- ✅ FIX: Wrap the 3 skill cards inside .skills-grid -->
+  <div class="skills-grid">
+    <div class="skill-card">
+      <img src="assets/images/Tech stack col1.png" alt="Tech Stack 1">
+    </div>
+
+    <div class="skill-card">
+      <img src="assets/images/Tech stack col2.png" alt="Tech Stack 2">
+    </div>
+
+    <div class="skill-card">
+      <img src="assets/images/Tech stack col3.png" alt="Tech Stack 3">
+    </div>
+  </div>
+
+  <!-- Certifications -->
+  <div class="certifications">
+    <h3>Certifications</h3>
+    <div class="cert-grid">
+      <img src="assets/images/GCP Badge.png" alt="GCP Badge">
+      <img src="assets/images/Google Business Intelligence Badge.png" alt="Google BI Badge">
+    </div>
+  </div>
+</section>
+
+
+  <!-- WHAT I DO -->
+  <section id="whatido" class="whatido">
+  <h2>What I Do</h2>
+  <div class="whatido-grid">
+    <div class="whatido-card blue">
+      <i data-lucide="search" class="icon"></i>
+      <h3>Project Scoping & Data Discovery</h3>
+      <p>Understanding business requirements and translating them into technical solutions. Working closely with stakeholders to define project scope.</p>
+    </div>
+
+    <div class="whatido-card red">
+      <i data-lucide="file-text" class="icon"></i>
+      <h3>Data Analysis & Reporting</h3>
+      <p>Advanced data analysis using SQL and Python. Creating comprehensive reports and dashboards to drive data-informed decision making.</p>
+    </div>
+
+    <div class="whatido-card green">
+      <i data-lucide="bar-chart-2" class="icon"></i>
+      <h3>Data Visualization</h3>
+      <p>Creating intuitive and interactive visualizations using Tableau and Power BI. Converting the complex data into easily comprehensible insights.</p>
+    </div>
+
+    <div class="whatido-card purple">
+      <i data-lucide="shuffle" class="icon"></i>
+      <h3>ELT & ETL Pipeline</h3>
+      <p>Designing and maintaining scalable data pipelines using DBT and BigQuery, ensuring smooth and efficient data transformation.</p>
+    </div>
+
+    <div class="whatido-card teal">
+      <i data-lucide="settings" class="icon"></i>
+      <h3>Automation</h3>
+      <p>Automating repetitive tasks and workflows using Python. Reducing manual effort and improving efficiency.</p>
+    </div>
+
+    <div class="whatido-card violet">
+      <i data-lucide="cloud" class="icon"></i>
+      <h3>Cloud Deployment</h3>
+      <p>Deploying and managing data solutions on cloud platforms like GCP and AWS. Ensuring scalable and secure infrastructure.</p>
+    </div>
+  </div>
+</section>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience">
+  <h2>Experience</h2>
+  <div class="experience-grid">
+
+    <div class="experience-card">
+      <h3>Data Analyst</h3>
+      <h4>Southeast Regional Cooperative | Aug 2025 – Present</h4>
+      <ul>
+        <li>Improved logistics efficiency by consolidating multi-source datasets and automating freight reports, cutting manual data work by 40%.</li>
+        <li>Reduced transportation costs by 15% by analyzing delivery patterns and optimizing vendor performance through KPI-driven insights.</li>
+      </ul>
+    </div>
+
+    <div class="experience-card">
+      <h3>Data Analyst – Healthcare Analytics</h3>
+      <h4>Shepherd Center, Georgia State University | Jan 2025 – May 2025</h4>
+      <ul>
+        <li>Developed a BI dashboard integrating 2,500+ MRI records, reducing clinical review time by 40% and improving cross-department visibility.</li>
+        <li>Enhanced MS progression monitoring using NLP and clustering models, improving early case detection accuracy across patient histories.</li>
+      </ul>
+    </div>
+
+    <div class="experience-card">
+      <h3>Data Analyst</h3>
+      <h4>Better Business Bureau | Aug 2024 – Dec 2024</h4>
+      <ul>
+        <li>Automated web scraping and data validation for 15K+ business profiles using Python and Selenium, saving 70% of manual processing time.</li>
+        <li>Built predictive models and dashboards that identified minority and women-owned business trends across 49 Georgia counties.</li>
+      </ul>
+    </div>
+
+    <div class="experience-card">
+      <h3>Applied Data Scientist Extern</h3>
+      <h4>Smartbridge | May 2023 – Jul 2023</h4>
+      <ul>
+        <li>Collaborated with cross-functional teams to design and implement machine learning pipelines, improving model scalability and deployment efficiency.</li>
+        <li>Optimized model accuracy and inference speed through hyperparameter tuning and real-time data processing, enhancing performance across use cases.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects" class="projects-section fade-in">
+  <h2>Featured Projects</h2>
+
+  <!-- Project 1: SQL Data Warehouse -->
+  <div class="project-card fade-in">
+    <div class="project-info">
+      <h4 class="project-category">DATA ANALYSIS IN SQL</h4>
+      <h3>SQL Data Analysis – Sales Data Warehouse</h3>
+      <p>Designed a SQL-based retail data warehouse using a star schema (<code>fact_sales</code>, <code>dim_customers</code>, <code>dim_products</code>). Built 12 analytical SQL modules covering KPIs, RFM analysis, and trend reporting.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/SQL-Data-Analysis--Sales-Data-Warehouse-" target="_blank" class="btn-project github-btn">View on GitHub</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/SQL Icon.png" alt="SQL Data Warehouse Project">
+    </div>
+  </div>
+
+  <!-- Project 2: Sales Customer Dashboard -->
+  <div class="project-card reverse fade-in">
+    <div class="project-info">
+      <h4 class="project-category">BUSINESS INTELLIGENCE</h4>
+      <h3>Sales & Customer Dashboard</h3>
+      <p>Created an interactive Tableau dashboard analyzing sales and customer performance, including YOY trends, profitability insights, and customer segmentation analysis.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/Sales-Customer-Dashboard" target="_blank" class="btn-project github-btn">View on GitHub</a>
+        <a href="https://public.tableau.com/views/SalesCustomerDashboards_17591109085900/CustomerDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" class="btn-project tableau-btn">View on Tableau</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/Sales Icon.png" alt="Sales Dashboard Project">
+    </div>
+  </div>
+
+  <!-- Project 3: Human Resource Dashboard -->
+  <div class="project-card fade-in">
+    <div class="project-info">
+      <h4 class="project-category">HR ANALYTICS</h4>
+      <h3>Human Resource Dashboard</h3>
+      <p>Developed a Tableau HR dashboard to visualize hiring trends, salary patterns, and workforce demographics, enabling data-driven HR decisions.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/Human-Resource-Dashboard" target="_blank" class="btn-project github-btn">View on GitHub</a>
+        <a href="https://public.tableau.com/views/HRDashboard_17587543406260/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" class="btn-project tableau-btn">View on Tableau</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/HR Icon.png" alt="Human Resource Dashboard">
+    </div>
+  </div>
+
+  <!-- Project 4: Financial Market EDA -->
+  <div class="project-card reverse fade-in">
+    <div class="project-info">
+      <h4 class="project-category">FINANCIAL ANALYSIS</h4>
+      <h3>Python EDA – Financial Analysis of AI Giants</h3>
+      <p>Performed data cleaning, correlation analysis, and visualization on financial market data of AI companies using Python (<code>pandas</code>, <code>matplotlib</code>, <code>seaborn</code>).</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/Python-EDA---Financial-Analysis-of-AI-Gaints" target="_blank" class="btn-project github-btn">View on GitHub</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/AI Analysis Icon.png" alt="Financial Analysis Project">
+    </div>
+  </div>
+
+  <!-- Project 5: Airlines Flight Analysis -->
+  <div class="project-card fade-in">
+    <div class="project-info">
+      <h4 class="project-category">AVIATION ANALYSIS</h4>
+      <h3>Python EDA – Airlines Flight Analysis</h3>
+      <p>Conducted exploratory analysis on Indain Airline flight data to uncover delay and cancellation patterns, and visualized carrier trends using Python libraries.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/Python-EDA---Airlines-Flight-Analysis" target="_blank" class="btn-project github-btn">View on GitHub</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/Flight Icon.png" alt="Airlines Flight Analysis Project">
+    </div>
+  </div>
+
+  <!-- Project 6: Medical Chatbot -->
+  <div class="project-card reverse fade-in">
+    <div class="project-info">
+      <h4 class="project-category">AI & NLP</h4>
+      <h3>Medical Chatbot</h3>
+      <p>Developed an AI chatbot using LangChain, Pinecone, Flask, and OpenAI APIs to summarize healthcare insights, enhancing accessibility and clinical data retrieval.</p>
+      <div class="project-buttons">
+        <a href="https://github.com/ATHISHMANI/Medical-Chatbot" target="_blank" class="btn-project github-btn">View on GitHub</a>
+      </div>
+    </div>
+    <div class="project-image">
+      <img src="assets/images/Chatbot Icon.png" alt="Medical Chatbot Project">
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+  <div class="contact-card">
+    <h2>Contact Information</h2>
+
+    <p>📍 <strong>Location:</strong> Atlanta, Georgia</p>
+    <p>📧 <strong>Email:</strong> 
+      <a href="mailto:athishmani.work@gmail.com" class="contact-link">athishmani.work@gmail.com</a>
+    </p>
+    <p>📞 <strong>Phone:</strong> +1 (404) 457-450</p>
+    <p>💼 <strong>LinkedIn:</strong> 
+      <a href="https://www.linkedin.com/in/athishmani/" target="_blank" class="contact-link">
+        linkedin.com/in/athishmani
+      </a>
+    </p>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-container">
+    <p>© 2025 Athish Mani. All rights reserved.</p>
+    <ul class="social-list">
+      <li><a href="https://www.linkedin.com/in/athishmani" target="_blank">LinkedIn</a></li>
+      <li><a href="https://github.com/ATHISHMANI" target="_blank">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
